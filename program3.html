@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox and Grid Layout</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            background:#f2f2f2;
+        }
+
+        /* Header */
+
+        header{
+            background:#0077cc;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        /* Flexbox Navigation */
+
+        nav{
+            display:flex;
+            justify-content:center;
+            background:#333;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            padding:15px 25px;
+        }
+
+        nav a:hover{
+            background:#555;
+        }
+
+        /* Grid Layout */
+
+        .container{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:20px;
+            padding:20px;
+        }
+
+        .box{
+            background:white;
+            border:2px solid #0077cc;
+            border-radius:10px;
+            padding:20px;
+            text-align:center;
+            box-shadow:0px 2px 5px gray;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Flexbox and Grid Example</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="box">
+        <h2>HTML</h2>
+        <p>HTML is used to create web pages.</p>
+    </div>
+
+    <div class="box">
+        <h2>CSS</h2>
+        <p>CSS is used to style web pages.</p>
+    </div>
+
+    <div class="box">
+        <h2>JavaScript</h2>
+        <p>JavaScript makes web pages interactive.</p>
+    </div>
+
+    <div class="box">
+        <h2>Bootstrap</h2>
+        <p>Bootstrap is a CSS framework.</p>
+    </div>
+
+    <div class="box">
+        <h2>Flexbox</h2>
+        <p>Flexbox is used for one-dimensional layouts.</p>
+    </div>
+
+    <div class="box">
+        <h2>Grid</h2>
+        <p>CSS Grid is used for two-dimensional layouts.</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Flexbox & Grid Layout Demo
+</footer>
+
+</body>
+</html>
